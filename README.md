@@ -207,13 +207,6 @@ Save Call Logs
 
 ---
 
-## Limitations
-
-Live call execution requires an active Omnidimension account with sufficient telephony balance.
-
-The application successfully integrates with Omnidimension APIs and handles contact management, campaign execution, and call tracking.
-
----
 
 ## Future Improvements
 
